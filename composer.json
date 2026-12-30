@@ -1,0 +1,17 @@
+{
+    "name": "launchyay/laravel-launch-check",
+    "description": "php artisan launch:check names what is easy to forget before a Laravel app goes live: debug on, mail that goes to the log, a readable .env, waiting migrations, no share picture.",
+    "keywords": ["laravel", "launch", "deploy", "checklist", "production", "artisan"],
+    "homepage": "https://launchyay.com",
+    "license": "MIT",
+    "authors": [{"name": "LaunchYay", "homepage": "https://launchyay.com"}],
+    "support": {"source": "https://github.com/LaunchYay/laravel-launch-check", "issues": "https://github.com/LaunchYay/laravel-launch-check/issues"},
+    "require": {
+        "php": "^8.2",
+        "illuminate/console": "^11.0|^12.0|^13.0",
+        "illuminate/http": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0"
+    },
+    "autoload": {"psr-4": {"LaunchYay\\LaunchCheck\\": "src/"}},
+    "extra": {"laravel": {"providers": ["LaunchYay\\LaunchCheck\\LaunchCheckServiceProvider"]}}
+}
